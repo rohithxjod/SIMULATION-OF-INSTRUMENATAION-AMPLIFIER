@@ -67,8 +67,10 @@ Where:
 | 2 | 0.1 | 0.3 | |
 | 3 | 0.1 | 0.4 | |
 | 4 | 0.1 | 0.5 | |
+## SIMULATION OUTPUT
+<img width="1918" height="963" alt="image" src="https://github.com/user-attachments/assets/1cec4a55-5055-48c3-a3a1-8d3a293baf4e" />
 
 ## RESULT
 Thus, the instrumentation amplifier circuit was designed and simulated successfully. The output voltage was observed and verified with the theoretical gain equation
-<img width="1918" height="963" alt="image" src="https://github.com/user-attachments/assets/1cec4a55-5055-48c3-a3a1-8d3a293baf4e" />
+
 
